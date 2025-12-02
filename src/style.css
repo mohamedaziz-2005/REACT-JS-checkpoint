@@ -1,0 +1,12 @@
+.divcard {
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.divmore {
+    margin-top: 5%;
+    margin-bottom: 3%;
+    display: flex;
+    justify-content: space-around;
+}
